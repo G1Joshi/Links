@@ -1,83 +1,321 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+
+<head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
-    />
-    <link
-      rel="shortcut icon"
-      href="https://www.flaticon.com/svg/vstatic/svg/3846/3846728.svg?token=exp=1614157367~hmac=771c513b27e5d4dabfc8af279f02df2c"
-      type="image/x-icon"
-    />
+    <title>G1Joshi — Profiles</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=Josefin+Sans:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="style.css" />
-    <title>Social Links</title>
-  </head>
-  <body>
-    <div class="social" onclick="expand()">
-      <i class="g1">G1</i>
-    </div>
-    <div class="social-links">
-      <div id="link1">
-        <center>
-          <a href="https://bit.ly/G1FaceBook" target="_blank">
-            <i class="fa fa-facebook"></i>
-          </a>
-        </center>
-      </div>
-      <div id="link2">
-        <center>
-          <a href="https://bit.ly/G1Twitter" target="_blank">
-            <i class="fa fa-twitter"></i>
-          </a>
-        </center>
-      </div>
-      <div id="link3">
-        <center>
-          <a href="https://bit.ly/G1Instagram" target="_blank">
-            <i class="fa fa-instagram"></i>
-          </a>
-        </center>
-      </div>
-      <div id="link4">
-        <center>
-          <a href="https://bit.ly/G1Linkedin" target="_blank">
-            <i class="fa fa-linkedin"></i>
-          </a>
-        </center>
-      </div>
-      <div id="link5">
-        <center>
-          <a href="https://bit.ly/G1Telegram" target="_blank">
-            <i class="fa fa-telegram"></i>
-          </a>
-        </center>
-      </div>
-      <div id="link6">
-        <center>
-          <a href="https://bit.ly/G1Github" target="_blank">
-            <i class="fa fa-github"></i>
-          </a>
-        </center>
-      </div>
-      <div id="link7">
-        <center>
-          <a href="https://bit.ly/G1Codepen" target="_blank">
-            <i class="fa fa-codepen"></i>
-          </a>
-        </center>
-      </div>
-      <div id="link8">
-        <center>
-          <a href="https://bit.ly/G1Stackoverflow" target="_blank">
-            <i class="fa fa-stack-overflow"></i>
-          </a>
-        </center>
-      </div>
-    </div>
+</head>
+
+<body data-mode="honeycomb">
+    <div class="ambient-glow" aria-hidden="true"></div>
+
+    <header class="topbar">
+        <a class="brand" href="https://g1joshi.dev/" target="_blank" rel="noopener noreferrer" title="Visit G1Joshi.dev" aria-label="Visit G1Joshi.dev portfolio website">
+            <span class="brand-badge">G1</span>
+            <span class="brand-text">G1Joshi<span>.dev</span></span>
+        </a>
+
+        <nav class="mode-switch" role="tablist" aria-label="Layout Mode">
+            <button type="button" class="mode-btn is-active" data-switch-mode="honeycomb" role="tab" aria-selected="true">
+                <i class="fa-solid fa-cubes" aria-hidden="true"></i>
+                <span>Honeycomb</span>
+            </button>
+            <button type="button" class="mode-btn" data-switch-mode="orbit" role="tab" aria-selected="false">
+                <i class="fa-solid fa-circle-nodes" aria-hidden="true"></i>
+                <span>Orbit</span>
+            </button>
+            <button type="button" class="mode-btn" data-switch-mode="carousel" role="tab" aria-selected="false">
+                <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                <span>Carousel</span>
+            </button>
+            <button type="button" class="mode-btn" data-switch-mode="sphere" role="tab" aria-selected="false">
+                <i class="fa-solid fa-globe" aria-hidden="true"></i>
+                <span>Sphere</span>
+            </button>
+            <button type="button" class="mode-btn" data-switch-mode="constellation" role="tab" aria-selected="false">
+                <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
+                <span>Constellation</span>
+            </button>
+            <button type="button" class="mode-btn" data-switch-mode="spiral" role="tab" aria-selected="false">
+                <i class="fa-solid fa-hurricane" aria-hidden="true"></i>
+                <span>Spiral</span>
+            </button>
+            <button type="button" class="mode-btn" data-switch-mode="helix" role="tab" aria-selected="false">
+                <i class="fa-solid fa-dna" aria-hidden="true"></i>
+                <span>Helix</span>
+            </button>
+            <button type="button" class="mode-btn" data-switch-mode="radar" role="tab" aria-selected="false">
+                <i class="fa-solid fa-satellite-dish" aria-hidden="true"></i>
+                <span>Radar</span>
+            </button>
+            <button type="button" class="mode-btn" data-switch-mode="gravity" role="tab" aria-selected="false">
+                <i class="fa-solid fa-atom" aria-hidden="true"></i>
+                <span>Gravity</span>
+            </button>
+            <button type="button" class="mode-btn" data-switch-mode="streams" role="tab" aria-selected="false">
+                <i class="fa-solid fa-bars-staggered" aria-hidden="true"></i>
+                <span>Streams</span>
+            </button>
+            <button type="button" class="mode-btn" data-switch-mode="metro" role="tab" aria-selected="false">
+                <i class="fa-solid fa-train-subway" aria-hidden="true"></i>
+                <span>Metro</span>
+            </button>
+            <button type="button" class="mode-btn" data-switch-mode="dock" role="tab" aria-selected="false">
+                <i class="fa-solid fa-window-maximize" aria-hidden="true"></i>
+                <span>Dock</span>
+            </button>
+            <button type="button" class="mode-btn" data-switch-mode="keys" role="tab" aria-selected="false">
+                <i class="fa-solid fa-keyboard" aria-hidden="true"></i>
+                <span>Keys</span>
+            </button>
+            <button type="button" class="mode-btn" data-switch-mode="bento" role="tab" aria-selected="false">
+                <i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>
+                <span>Bento</span>
+            </button>
+            <button type="button" class="mode-btn" data-switch-mode="palette" role="tab" aria-selected="false">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                <span>Palette</span>
+            </button>
+            <button type="button" class="mode-btn" data-switch-mode="terminal" role="tab" aria-selected="false">
+                <i class="fa-solid fa-terminal" aria-hidden="true"></i>
+                <span>Terminal</span>
+            </button>
+        </nav>
+    </header>
+
+    <main class="stage">
+        <!-- 1. Honeycomb (4-layer centered hexagon) -->
+        <section id="honeycomb-view" class="view view-padded" aria-label="Honeycomb profile links">
+            <div class="section-header">
+                <h1>Honeycomb Network</h1>
+                <p id="honeycomb-preview">Explore verified profiles via <code>G1Joshi.github.io/Connect/</code></p>
+            </div>
+            <div id="honeycomb-grid" class="honeycomb-grid"></div>
+        </section>
+
+        <!-- 2. Orbit -->
+        <section id="orbit-view" class="view view-fullscreen" aria-label="Orbit profile links" hidden>
+            <div id="orbit-stage" class="orbit-stage is-open">
+                <svg id="orbit-guides" class="orbit-guides" aria-hidden="true"></svg>
+                <button type="button" id="orbit-core" class="orbit-core" aria-expanded="true" aria-label="Toggle G1 orbit links">
+                    <span class="orbit-core-pulse" aria-hidden="true"></span>
+                    <span class="orbit-core-label">G1</span>
+                </button>
+                <div id="orbit-items" class="orbit-items"></div>
+                <p id="orbit-status" class="floating-status">
+                    Click <strong>G1</strong> to toggle · Hover any icon to preview
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. Bento -->
+        <section id="bento-view" class="view view-padded" aria-label="Bento profile links" hidden>
+            <div class="section-header-row">
+                <div>
+                    <h1>Bento Directory</h1>
+                    <p>Verified profiles organized by focus area</p>
+                </div>
+                <div class="bento-search-wrap">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    <input id="bento-search" type="search" placeholder="Filter profiles (e.g. peerlist, monkeytype, gitbook)..." autocomplete="off" />
+                </div>
+            </div>
+            <div id="bento-grid" class="bento-grid"></div>
+        </section>
+
+        <!-- 4. 3D Carousel -->
+        <section id="carousel-view" class="view view-fullscreen" aria-label="3D carousel profile rings" hidden>
+            <div id="carousel-stage" class="carousel-stage">
+                <div id="carousel-items" class="carousel-items"></div>
+                <p id="carousel-status" class="floating-status">
+                    3D Orbiting Carousel · Move cursor or drag to steer
+                </p>
+            </div>
+        </section>
+
+        <!-- 5. Dock -->
+        <section id="dock-view" class="view view-fullscreen" aria-label="Dock profile launcher" hidden>
+            <div class="dock-stage">
+                <div id="dock-spotlight" class="dock-spotlight">
+                    <div class="spotlight-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></div>
+                    <span class="spotlight-group">code</span>
+                    <h1 class="spotlight-title">GitHub</h1>
+                    <code class="spotlight-url">https://G1Joshi.github.io/Connect/github/</code>
+                    <div class="spotlight-actions">
+                        <button type="button" id="dock-prev" class="dock-nav-btn" aria-label="Previous profile">
+                            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                        </button>
+                        <a id="spotlight-cta" class="spotlight-cta" href="https://G1Joshi.github.io/Connect/github/" target="_blank" rel="noopener noreferrer">
+                            Open Profile <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                        <button type="button" id="dock-next" class="dock-nav-btn" aria-label="Next profile">
+                            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="dock-bar-wrap">
+                    <div id="dock-bar" class="dock-bar"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. 3D Sphere -->
+        <section id="sphere-view" class="view view-fullscreen" aria-label="3D Sphere profile links" hidden>
+            <div id="sphere-stage" class="sphere-stage">
+                <div id="sphere-items" class="sphere-items"></div>
+                <p id="sphere-status" class="floating-status">
+                    3D Sphere · Move cursor or drag to rotate
+                </p>
+            </div>
+        </section>
+
+        <!-- 7. Constellation -->
+        <section id="constellation-view" class="view view-fullscreen" aria-label="Constellation profile graph" hidden>
+            <div id="constellation-stage" class="constellation-stage">
+                <canvas id="constellation-canvas" aria-hidden="true"></canvas>
+                <div class="constellation-center" aria-hidden="true">G1</div>
+                <div id="constellation-nodes" class="constellation-nodes"></div>
+                <p id="constellation-status" class="floating-status">
+                    Hover any star to trace Connect links
+                </p>
+            </div>
+        </section>
+
+        <!-- 8. Spiral Vortex -->
+        <section id="spiral-view" class="view view-fullscreen" aria-label="Spiral profile links" hidden>
+            <div id="spiral-stage" class="spiral-stage">
+                <svg id="spiral-guides" class="spiral-guides" aria-hidden="true"></svg>
+                <div class="spiral-center" aria-hidden="true">G1</div>
+                <div id="spiral-items" class="spiral-items"></div>
+                <p id="spiral-status" class="floating-status">
+                    Golden-angle spiral · Hover any node to inspect
+                </p>
+            </div>
+        </section>
+
+        <!-- 9. Kinetic Streams -->
+        <section id="streams-view" class="view view-fullscreen" aria-label="Kinetic streams profile links" hidden>
+            <div class="streams-shell">
+                <div id="streams-lanes" class="streams-lanes"></div>
+                <p id="streams-status" class="floating-status">
+                    Hover any lane to pause · Click any pill to open
+                </p>
+            </div>
+        </section>
+
+        <!-- 10. Gravity Physics Field -->
+        <section id="gravity-view" class="view view-fullscreen" aria-label="Interactive gravity field links" hidden>
+            <div id="gravity-stage" class="gravity-stage">
+                <canvas id="gravity-canvas" aria-hidden="true"></canvas>
+                <div id="gravity-nodes" class="gravity-nodes"></div>
+                <p id="gravity-status" class="floating-status">
+                    Interactive Gravity Field · Move cursor to ripple orbs
+                </p>
+            </div>
+        </section>
+
+        <!-- 11. Command Palette -->
+        <section id="palette-view" class="view view-fullscreen" aria-label="Command palette launcher" hidden>
+            <div class="palette-shell">
+                <div class="palette-card">
+                    <div class="palette-search-row">
+                        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                        <input id="palette-input" type="search" placeholder="Jump to any profile (type name, handle, or category)..." autocomplete="off" />
+                        <kbd class="palette-kbd">↵ Open</kbd>
+                    </div>
+                    <div id="palette-cats" class="palette-cats"></div>
+                    <div id="palette-results" class="palette-results" role="listbox" aria-label="Profiles"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 12. Sonar Radar -->
+        <section id="radar-view" class="view view-fullscreen" aria-label="Sonar radar profile scanner" hidden>
+            <div id="radar-stage" class="radar-stage">
+                <div id="radar-dish" class="radar-dish">
+                    <div class="radar-sweep" aria-hidden="true"></div>
+                    <div class="radar-ping" aria-hidden="true"></div>
+                    <div class="radar-ping is-delayed" aria-hidden="true"></div>
+                    <div class="radar-crosshair-x" aria-hidden="true"></div>
+                    <div class="radar-crosshair-y" aria-hidden="true"></div>
+                    <div class="radar-core" aria-hidden="true">G1</div>
+                    <div id="radar-blips" class="radar-blips"></div>
+                </div>
+                <p id="radar-status" class="floating-status">
+                    Sonar sweep locked · Hover any blip to inspect
+                </p>
+            </div>
+        </section>
+
+        <!-- 13. 3D Double Helix -->
+        <section id="helix-view" class="view view-fullscreen" aria-label="Double helix profile strand" hidden>
+            <div id="helix-stage" class="helix-stage">
+                <svg id="helix-rungs" class="helix-rungs" aria-hidden="true"></svg>
+                <div id="helix-nodes" class="helix-nodes"></div>
+                <p id="helix-status" class="floating-status">
+                    3D Double Helix · Hover any base node to inspect
+                </p>
+            </div>
+        </section>
+
+        <!-- 14. Metro Transit Map -->
+        <section id="metro-view" class="view view-padded" aria-label="Metro transit profile map" hidden>
+            <div class="section-header-row">
+                <div>
+                    <h1>Connect Metro</h1>
+                    <p id="metro-preview">Express transit lines via <code>G1Joshi.github.io/Connect/</code></p>
+                </div>
+            </div>
+            <div id="metro-lines" class="metro-lines"></div>
+        </section>
+
+        <!-- 15. RGB Mechanical Keys -->
+        <section id="keys-view" class="view view-padded" aria-label="Mechanical keyboard profile deck" hidden>
+            <div class="section-header-row">
+                <div>
+                    <h1>Keycap Deck</h1>
+                    <p id="keys-preview">Tactile RGB deck via <code>G1Joshi.github.io/Connect/</code></p>
+                </div>
+            </div>
+            <div id="keys-board" class="keys-board"></div>
+        </section>
+
+        <!-- 16. Terminal -->
+        <section id="terminal-view" class="view view-fullscreen" aria-label="Terminal profile launcher" hidden>
+            <div class="terminal-window">
+                <div class="terminal-chrome">
+                    <div class="terminal-dots" aria-hidden="true">
+                        <span class="dot dot-red"></span>
+                        <span class="dot dot-yellow"></span>
+                        <span class="dot dot-green"></span>
+                    </div>
+                    <span class="terminal-title">visitor@g1joshi.dev: ~/Connect</span>
+                </div>
+                <div class="terminal-quick" aria-label="Quick commands">
+                    <button type="button" class="cmd-chip" data-cmd="ls">ls</button>
+                    <button type="button" class="cmd-chip" data-cmd="whoami">whoami</button>
+                    <button type="button" class="cmd-chip" data-cmd="grep practice">grep practice</button>
+                    <button type="button" class="cmd-chip" data-cmd="open github">open github</button>
+                    <button type="button" class="cmd-chip" data-cmd="mode sphere">mode sphere</button>
+                    <button type="button" class="cmd-chip" data-cmd="help">help</button>
+                    <button type="button" class="cmd-chip" data-cmd="clear">clear</button>
+                </div>
+                <div id="terminal-output" class="terminal-output"></div>
+                <form id="terminal-form" class="terminal-input-row" autocomplete="off">
+                    <label for="terminal-input" class="terminal-prompt">visitor@g1joshi:~$</label>
+                    <input id="terminal-input" type="text" placeholder="ls | grep <term> | open <slug> | mode <name> (Tab to autocomplete)..." spellcheck="false" />
+                </form>
+            </div>
+        </section>
+    </main>
+
     <script src="script.js"></script>
-  </body>
+</body>
+
 </html>
